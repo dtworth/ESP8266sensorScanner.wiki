@@ -11,4 +11,6 @@ Although I carry the code for tracking vehicles, I am not sure how accurate, rel
 
 I hope to include a telnet interface that allow more real-time control of a vehicle either from computer or a iPhone app.  I would also like to be able to adjust and store parameters such as acceleration, deceleration rates,  
 
-I might also try to write a version that uses a WEMOS D1 mini Pro which has more GPIO pins available and also has an analog input pin.  An analog input pin would be helpful for adjusting the detection threshold for the IR Phototransitor signal 
+I might also try to write a version that uses a WEMOS D1 mini Pro which has more GPIO pins available and also has an analog input pin.  An analog input pin would be helpful for adjusting the detection threshold for the IR Phototransitor signal.
+
+More details about Faller Vehicles can be found here: [https://sites.google.com/view/fallervehicles/home](https://sites.google.com/view/fallervehicles/home)
